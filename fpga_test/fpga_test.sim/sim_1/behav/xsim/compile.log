@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/456/Desktop/fpga_test/fpga_test/fpga_test.srcs/sim_1/new/tb_fpga_test.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_fpga_test
+ERROR: [VRFC 10-2939] 'and_if' is an unknown type [C:/Users/456/Desktop/fpga_test/fpga_test/fpga_test.srcs/sim_1/new/tb_fpga_test.v:23]
+ERROR: [VRFC 10-2865] module 'tb_fpga_test' ignored due to previous errors [C:/Users/456/Desktop/fpga_test/fpga_test/fpga_test.srcs/sim_1/new/tb_fpga_test.v:23]
+WARNING: [VRFC 10-8434] closing label :tb is only allowed in SystemVerilog mode [C:/Users/456/Desktop/fpga_test/fpga_test/fpga_test.srcs/sim_1/new/tb_fpga_test.v:35]
